@@ -16,5 +16,9 @@ export const products = [
   { id: 'pc-003', name: 'F1 - Sauber',   price: 4000,  image: '/products/f1 - sauber.jpg', category: 'Premium' },
   { id: 'pc-004', name: 'BMW',   price: 4500,  image: '/products/fnf - bmw.jpg', category: 'Premium', inStock: false},
   { id: 'pc-005', name: 'F1 - Redbull',      price: 5000, image: '/products/f1 - redbull.jpg', category: 'Premium', inStock: false},
+  { id: 'pc-006', name: 'F1 - Ferrari',   price: 5000,  image: '/products/f1 - ferrari.jpg', category: 'Premium' },
+  { id: 'pc-007', name: 'F1 - Alpine',   price: 4000,  image: '/products/f1 - alpine.jpg', category: 'Premium' },
+  { id: 'pc-008', name: 'F1 - Atlassian',   price: 4000,  image: '/products/f1 - atlassian.jpg', category: 'Premium' },
   
 ]
+
