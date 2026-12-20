@@ -12,11 +12,9 @@
 
 export const products = [
   { id: 'pc-001', name: 'Enzo Ferrai - Boulveard',      price: 4500, image: '/products/boulveard - enzo.jpg', category: 'Premium' },
-  { id: 'pc-002', name: 'Retro Robot Keychain',     price: 700,  image: '', category: 'Basic' },
-  { id: 'pc-003', name: 'Holo Sticker Pack (10)',   price: 700,  image: '', category: 'Basic' },
-  { id: 'pc-004', name: 'Mini Arcade Cabinet',      price: 1500, image: '', category: 'Silver' },
-  { id: 'pc-005', name: 'Enamel Pin — Saturn',      price: 3000,  image: '', category: 'Premium' },
-  { id: 'pc-006', name: 'Blind Box — Space Series', price: 3000, image: '', category: 'Premium' },
-  { id: 'pc-007', name: 'Acrylic Standee — Ghost',  price: 3000,  image: '', category: 'Premium' },
-  { id: 'pc-008', name: 'Vintage Trading Card',     price: 3000, image: '', category: 'Premium', inStock: false },
+  { id: 'pc-002', name: 'F1 - McLaren',     price: 4000,  image: '/products/f1 - mclaren.jpg', category: 'Premium' },
+  { id: 'pc-003', name: 'F1 - Sauber',   price: 4000,  image: '/products/f1 - sauber.jpg', category: 'Premium' },
+  { id: 'pc-004', name: 'BMW',   price: 4500,  image: '/products/fnf - bmw.jpg', category: 'Premium' },
+  { id: 'pc-005', name: 'F1 - Redbull',      price: 5000, image: '/products/f1 - redbull.jpg', category: 'Premium', inStock: false},
+  
 ]
