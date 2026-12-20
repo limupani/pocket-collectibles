@@ -14,7 +14,7 @@ export const products = [
   { id: 'pc-001', name: 'Enzo Ferrai - Boulveard',      price: 4500, image: '/products/boulveard - enzo.jpg', category: 'Premium' },
   { id: 'pc-002', name: 'F1 - McLaren',     price: 4000,  image: '/products/f1 - mclaren.jpg', category: 'Premium' },
   { id: 'pc-003', name: 'F1 - Sauber',   price: 4000,  image: '/products/f1 - sauber.jpg', category: 'Premium' },
-  { id: 'pc-004', name: 'BMW',   price: 4500,  image: '/products/fnf - bmw.jpg', category: 'Premium' },
+  { id: 'pc-004', name: 'BMW',   price: 4500,  image: '/products/fnf - bmw.jpg', category: 'Premium', inStock: false},
   { id: 'pc-005', name: 'F1 - Redbull',      price: 5000, image: '/products/f1 - redbull.jpg', category: 'Premium', inStock: false},
   
 ]
