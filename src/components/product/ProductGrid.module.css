@@ -1,0 +1,49 @@
+/* 2 columns on phones → 3 on tablets → 4 on desktop */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (min-width: 760px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--gap);
+  }
+}
+
+@media (min-width: 1040px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.empty {
+  padding: 60px 0;
+  text-align: center;
+}
+
+/* cards rise in one after another on first load */
+.cell {
+  display: flex;
+  flex-direction: column;
+  animation: rise 0.5s var(--ease) both;
+  animation-delay: calc(var(--i) * 50ms);
+}
+
+.cell > article {
+  flex: 1;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell {
+    animation: none;
+  }
+}

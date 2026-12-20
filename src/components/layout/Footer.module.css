@@ -1,0 +1,30 @@
+.box {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 48px 0 24px;
+  padding: 20px 24px;
+  border: var(--stroke) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.line {
+  margin: 0;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: right;
+}
+
+.links a {
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}

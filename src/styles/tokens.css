@@ -1,0 +1,36 @@
+/* ─────────────────────────────────────────────────────────────
+   DESIGN TOKENS — change the whole look from here.
+   Retro-futuristic: pale paper, hairline ink outlines,
+   pill shapes, mono labels, a sky-blue + lavender accent.
+   ───────────────────────────────────────────────────────────── */
+
+:root {
+  /* colour */
+  --bg: #e9ece3;          /* pale sage page */
+  --paper: #f6f6f1;       /* cards / panels */
+  --ink: #121212;         /* text + outlines */
+  --ink-soft: #6b6d66;    /* secondary text */
+  --line: #121212;
+  --accent: #8fcaf2;      /* sky blue (buttons, highlights) */
+  --accent-2: #b7a8f4;    /* lavender (cat collar) */
+  --accent-strong: #2f5be0; /* bold blue for the hero asterisk */
+  --danger: #d9544f;
+
+  /* type */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+
+  /* shape */
+  --stroke: 1.5px;
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  /* spacing */
+  --gap: 16px;
+  --page-pad: clamp(14px, 4vw, 40px);
+  --max-width: 1200px;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

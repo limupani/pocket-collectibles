@@ -1,0 +1,35 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: var(--stroke) solid var(--line);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.stepper button {
+  width: 32px;
+  height: 30px;
+  border: 0;
+  background: transparent;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.stepper button:hover {
+  background: var(--accent);
+}
+
+.qty {
+  min-width: 28px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (pointer: coarse) {
+  .stepper button {
+    width: 40px;
+    height: 38px;
+  }
+}

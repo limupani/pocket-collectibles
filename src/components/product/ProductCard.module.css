@@ -1,0 +1,92 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 10px;
+  border: var(--stroke) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 0 var(--ink);
+}
+
+.card:hover img {
+  transform: scale(1.04);
+}
+
+.body {
+  flex: 1;
+  padding: 0 4px;
+}
+
+.category {
+  color: var(--ink-soft);
+}
+
+.name {
+  margin: 4px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 4px 2px;
+  border-top: var(--stroke) solid var(--line);
+}
+
+.price {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.add {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.soldOut .price,
+.soldOut .name {
+  color: var(--ink-soft);
+}
+
+.soldOut:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.soldOut:hover img {
+  transform: none;
+}
+
+/* tighter cards on small phones (2-column grid) */
+@media (max-width: 520px) {
+  .card {
+    padding: 8px;
+    gap: 10px;
+    border-radius: 18px;
+  }
+  .name {
+    font-size: 14px;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .price {
+    font-size: 14px;
+  }
+  .add {
+    width: 100%;
+  }
+}
