@@ -11,12 +11,12 @@
 // ─────────────────────────────────────────────────────────────
 
 export const products = [
-  { id: 'pc-001', name: 'Midnight Cat Figure',      price: 1800, image: '', category: 'Figures' },
-  { id: 'pc-002', name: 'Retro Robot Keychain',     price: 650,  image: '', category: 'Keychains' },
-  { id: 'pc-003', name: 'Holo Sticker Pack (10)',   price: 450,  image: '', category: 'Stickers' },
-  { id: 'pc-004', name: 'Mini Arcade Cabinet',      price: 3200, image: '', category: 'Minis' },
-  { id: 'pc-005', name: 'Enamel Pin — Saturn',      price: 550,  image: '', category: 'Pins' },
-  { id: 'pc-006', name: 'Blind Box — Space Series', price: 1500, image: '', category: 'Blind Box' },
-  { id: 'pc-007', name: 'Acrylic Standee — Ghost',  price: 900,  image: '', category: 'Standees' },
-  { id: 'pc-008', name: 'Vintage Trading Card',     price: 2500, image: '', category: 'Cards', inStock: false },
+  { id: 'pc-001', name: 'Enzo Ferrai - Boulveard',      price: 4500, image: '/products/boulveard - enzo.jpg', category: 'Premium' },
+  { id: 'pc-002', name: 'Retro Robot Keychain',     price: 700,  image: '', category: 'Basic' },
+  { id: 'pc-003', name: 'Holo Sticker Pack (10)',   price: 700,  image: '', category: 'Basic' },
+  { id: 'pc-004', name: 'Mini Arcade Cabinet',      price: 1500, image: '', category: 'Silver' },
+  { id: 'pc-005', name: 'Enamel Pin — Saturn',      price: 3000,  image: '', category: 'Premium' },
+  { id: 'pc-006', name: 'Blind Box — Space Series', price: 3000, image: '', category: 'Premium' },
+  { id: 'pc-007', name: 'Acrylic Standee — Ghost',  price: 3000,  image: '', category: 'Premium' },
+  { id: 'pc-008', name: 'Vintage Trading Card',     price: 3000, image: '', category: 'Premium', inStock: false },
 ]

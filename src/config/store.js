@@ -16,7 +16,7 @@ export const STORE = {
   // WhatsApp number in international format, digits only:
   // country code + number, no "+", spaces or leading 0.
   // e.g. Pakistan 0300 1234567  →  '923001234567'
-  whatsappNumber: '923001234567',
+  whatsappNumber: '923123213551',
 
   // Flat delivery charge added to every order (in store currency). Set fee: 0 for free delivery.
   delivery: {
@@ -37,5 +37,5 @@ export const STORE = {
     locale: 'en-PK',
   },
 
-  instagram: 'https://instagram.com/', // optional, shown in footer
+  instagram: 'https://instagram.com/pocketcollectibles.pk', // optional, shown in footer
 }
